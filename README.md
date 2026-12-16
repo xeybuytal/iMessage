@@ -61,3 +61,14 @@ SELECT phone, status FROM send_tasks WHERE status='fail';
 3.虚拟机动态启停：结合虚拟化管理API，实现虚拟机根据任务量自动启停，降低主机资源占用。
 
 4.多模板消息支持：建立消息模板库，支持根据不同业务场景快速切换发送内容。
+
+## 五、联系方式
+官网：https://xeybuytal.github.io/xeybuytalo.github.io/ 
+
+虚拟机群发：https://xeybuytalo.github.io/xeybuytalo.github.io/xuniji-qunfa.html 
+
+RCS 群发：https://xeybuytalo.github.io/xeybuytalo.github.io/rcs.html 
+
+苹果 ID 注册：https://xeybuytalo.github.io/xeybuytalo.github.io/apple-id.html
+
+认准唯一Telegram客服：@im6622
