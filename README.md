@@ -1,5 +1,6 @@
 # iMessage
 iMessage Mass Messaging System
+[![图片说明](https://github.com/xeybuytal/iMessage/blob/main/3.jpg)](https://xeybuytal.github.io/xeybuytalo.github.io/)
 
 ## 一、系统核心架构：为什么选择虚拟机集群方案？
 iMessage的发送依赖苹果官方生态，需绑定合规Apple ID与macOS/iOS设备，单账号高频次发送极易触发风控机制，导致账号受限甚至封禁。
